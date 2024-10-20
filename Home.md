@@ -20,5 +20,7 @@ brew install hyperkit
 
 minikube start
 
+minikube kubectl -- get pods
+
 
 
