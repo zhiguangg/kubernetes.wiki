@@ -6,4 +6,10 @@
 2. kubernetes support
 3. yaml from red hat
 4. Non-breaking space highlighter
+### oracle virtual box  (7.1.4)
+### minikube
+To install the latest minikube stable release on x86-64 macOS using binary download:
+
+curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-darwin-amd64
+sudo install minikube-darwin-amd64 /usr/local/bin/minikube
 
