@@ -13,3 +13,12 @@ To install the latest minikube stable release on x86-64 macOS using binary downl
 curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-darwin-amd64
 sudo install minikube-darwin-amd64 /usr/local/bin/minikube
 
+install brew
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+brew install hyperkit
+
+minikube start
+
+
+
