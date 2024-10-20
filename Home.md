@@ -1,4 +1,4 @@
-# Set up environment
+# Set up environment MacOS x86
 
 ### Editor: VSCode
 ### plugins:
