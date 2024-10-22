@@ -7,4 +7,5 @@
 ## persistent volume (pv) vs persistent volume claim
 ## storage classes
 > static class vs dynamic class
+## configMap
 
