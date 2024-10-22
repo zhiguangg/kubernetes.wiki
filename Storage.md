@@ -6,6 +6,8 @@
 > > volumeMounts: mountPath:
 ## persistent volume (pv) vs persistent volume claim
 ## storage classes
+> https://kubernetes.io/docs/concepts/storage/
+
 > static class vs dynamic class
 ## configMap
 
