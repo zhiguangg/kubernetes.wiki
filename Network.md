@@ -1,9 +1,9 @@
-# service
+### service
 
-# ingress
+### ingress
 to-do
-# load balancer
+### load balancer
 
-# pod to pod communication
+### pod to pod communication
 
-# namespace
+### namespace
