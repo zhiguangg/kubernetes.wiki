@@ -1,4 +1,4 @@
-# Pod
+1. Pod
 
 ### to start kubernetes
 
@@ -8,13 +8,13 @@
 
 `kubectl create -f pod.yaml`
 
-# ReplicaSet (abbr rs)
+2. ReplicaSet (abbr rs)
 
 `kubectl create -f replicates`
 
 `kubectl delete rs my-replicaset`
 
-# Deployment (abbr deploy)
+3. Deployment (abbr deploy)
 
 `kubectl create -f deployment.yaml`
 
