@@ -39,3 +39,8 @@ boot  docker-entrypoint.d  etc                   lib   media  opt  root  sbin  s
 2024/10/23 02:26:49 [notice] 1#1: start worker process 30
 2024/10/23 02:26:49 [notice] 1#1: start worker process 31
 ```
+### Getting more information
+`kubectl describe pod my-deployment-794bd7d84b-9j7wq`
+### Tricks for creating yaml file
+`kubectl get service kubernetes -o yaml > mysrvc.yaml`
+### 
