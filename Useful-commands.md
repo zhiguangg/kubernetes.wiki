@@ -62,3 +62,5 @@ my-deployment-794bd7d84b-9j7wq   0m           15Mi
 NAME       CPU(cores)   CPU%   MEMORY(bytes)   MEMORY%   
 minikube   864m         43%    1622Mi          76% 
 ```
+### 7. Accessing dashboard
+`minikube dashboard`
