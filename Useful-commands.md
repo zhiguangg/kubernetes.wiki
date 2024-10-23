@@ -45,5 +45,15 @@ boot  docker-entrypoint.d  etc                   lib   media  opt  root  sbin  s
 `kubectl get service kubernetes -o yaml > mysrvc.yaml`
 ### 5. Making changes on the fly
 kubernetes objects: pod, service, deployment, ingress
+
 `kubectl edit deploy my-deployment`
 ### 6. See CPU and memory usage
+`minikube addons enable metrics-server`
+
+`kubectl top pod`
+
+`kubectl top pod my-deployment-794bd7d84b-9j7wq`
+```
+NAME                             CPU(cores)   MEMORY(bytes)   
+my-deployment-794bd7d84b-9j7wq   0m           15Mi 
+```
