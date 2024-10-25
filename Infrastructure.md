@@ -52,14 +52,29 @@ label a node. (key-value pair)
 
 `kubectl label ip-172-20-102-252.us-east-2.compute.internal location=frontend`
 
-in yaml file, can use nodeName - just one node; nodeSelector - several node with the label
+in affinity.yaml file, can use nodeName - just one node; nodeSelector - several node with the label
 ```
   containers:
   nodeSelector:
     location: frontend
 ```
 `kubectl create -f affinity.yaml`
-  
+### taints and tolerations
+`kubectl taint nodes ip-172-20-102-251.us-east-2.compute.internal team=devops:NoSchedule`
+
+in tolerations.yaml file, 
+```
+  containers:
+  tolerations:
+    - key: "team"
+      operator: "Equal"
+      value: "devops"
+      effect: "NoSchedule"
+```
+deploy
+untaint
+`kubectl taint nodes ip-172-20-102-251.us-east-2.compute.internal team:NoSchedule-`
+
   
 
 
