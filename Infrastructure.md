@@ -82,6 +82,10 @@ change maxSize/minSize
 `kops update cluster --yes`
 ### tear down infrastructure
 `kops delete cluster --yes`
+### alternatives 
+1. aws eks
+2. aws fargate 
+
 
   
 
