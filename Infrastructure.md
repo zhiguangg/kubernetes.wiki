@@ -46,7 +46,21 @@ to get node ready for dev/dev op work
 `kubectl drain ip-172-20-102-252.us-east-2.compute.internal`
 
 get node ready for deploy again
-`kubectl uncured ip-172-20-102-252.us-east-2.compute.internal`
+`kubectl uncordon ip-172-20-102-252.us-east-2.compute.internal`
+### pod affinity
+label a node. (key-value pair)
+
+`kubectl label ip-172-20-102-252.us-east-2.compute.internal location=frontend`
+
+in yaml file, can use nodeName - just one node; nodeSelector - several node with the label
+```
+  containers:
+  nodeSelector:
+    location: frontend
+```
+`kubectl create -f affinity.yaml`
+  
+  
 
 
 
