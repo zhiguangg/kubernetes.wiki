@@ -74,6 +74,14 @@ in tolerations.yaml file,
 deploy
 untaint
 `kubectl taint nodes ip-172-20-102-251.us-east-2.compute.internal team:NoSchedule-`
+### increate and recreates nodes
+`kops get ig`   ig - instance group
+
+`kops edit ig nodes`
+change maxSize/minSize
+`kops update cluster --yes`
+### tear down infrastructure
+`kops delete cluster --yes`
 
   
 
