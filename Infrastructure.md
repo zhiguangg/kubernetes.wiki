@@ -40,6 +40,13 @@ Creating a cluster with KOPS (note, ignore "Configure DNS"): https://github.com/
 ### kubernetes contexts
 1. `kubectl config user-context kubecourse.k8s.local`
 ### deploy pods to cluster
+`kubectl create -f deployment.yaml`
+### maintenance mode 
+to get node ready for dev/dev op work
+`kubectl drain ip-172-20-102-252.us-east-2.compute.internal`
+
+get node ready for deploy again
+`kubectl uncured ip-172-20-102-252.us-east-2.compute.internal`
 
 
 
